@@ -1,25 +1,19 @@
-RAG Service (Refactored)
+# RAG Service (Refactored)
 
 Ini adalah versi refactored dari layanan RAG (Retrieval-Augmented Generation) sederhana. Proyek ini bertujuan mengubah skrip proof-of-concept menjadi aplikasi yang memenuhi standar production-grade, dengan fokus pada prinsip Clean Architecture, keamanan, dan skalabilitas.
 
-🚀 Fitur Utama
+# 🚀 Fitur Utama
 
 Dibandingkan dengan versi legacy, versi ini memiliki peningkatan signifikan:
+1. Arsitektur Modular: Kode dipisahkan berdasarkan tanggung jawab (Separation of Concerns) menjadi layer API, Core Logic, dan Infrastructure.
+2. Keamanan Data: Menggunakan UUID untuk ID dokumen guna mencegah Race Condition dan tabrakan data.
+3. Input Validation: Validasi ketat pada input teks untuk mencegah payload kosong atau serangan DOS.
+4. Konsistensi Pencarian: Implementasi algoritma Cosine Similarity manual pada In-Memory Store agar logika pencariannya identik dengan Qdrant (Vector-based).
+5. Dependency Injection: Menggunakan fitur Depends dari FastAPI untuk manajemen dependensi yang fleksibel dan mudah diuji.
+6. Error Handling: Penanganan exception yang spesifik dan pesan error yang informatif namun aman.
 
-Arsitektur Modular: Kode dipisahkan berdasarkan tanggung jawab (Separation of Concerns) menjadi layer API, Core Logic, dan Infrastructure.
-
-Keamanan Data: Menggunakan UUID untuk ID dokumen guna mencegah Race Condition dan tabrakan data.
-
-Input Validation: Validasi ketat pada input teks untuk mencegah payload kosong atau serangan DOS.
-
-Konsistensi Pencarian: Implementasi algoritma Cosine Similarity manual pada In-Memory Store agar logika pencariannya identik dengan Qdrant (Vector-based).
-
-Dependency Injection: Menggunakan fitur Depends dari FastAPI untuk manajemen dependensi yang fleksibel dan mudah diuji.
-
-Error Handling: Penanganan exception yang spesifik dan pesan error yang informatif namun aman.
-
-📂 Struktur Proyek
-
+# 📂 Struktur Proyek
+```
 .
 ├── app/
 │   ├── core/           # Logika bisnis inti (bebas dari framework HTTP)
@@ -35,9 +29,9 @@ Error Handling: Penanganan exception yang spesifik dan pesan error yang informat
 ├── notes.md            # Laporan teknis refactoring
 ├── requirements.txt    # Daftar dependensi
 └── README.md           # Dokumentasi ini
+```
 
-
-🛠️ Cara Menjalankan
+# 🛠️ Cara Menjalankan
 
 Prasyarat
 
