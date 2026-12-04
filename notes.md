@@ -21,7 +21,7 @@ Aplikasi dipecah menjadi lapisan tanggung jawab yang jelas untuk menghindari Spa
 2. Dependency Injection (DI)
 
 Seluruh dependensi (Database Client, Embedding Service) disuntikkan (injected) melalui parameter konstruktor menggunakan fitur Depends FastAPI.
-- Benefit: Memungkinkan pengujian unit (tests/test_core.py) berjalan tanpa koneksi database nyata, dengan menyuntikkan Mock Objects atau implementasi In-Memory yang terisolasi.
+- Benefit: Memungkinkan pengujian unit (test/test_core.py) berjalan tanpa koneksi database nyata, dengan menyuntikkan Mock Objects atau implementasi In-Memory yang terisolasi.
 
 3. Robust "Strategy Pattern" for Storage
 

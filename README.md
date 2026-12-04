@@ -1,5 +1,7 @@
 # RAG Service (Refactored)
 
+[![tests](https://github.com/Nanangsr/Assessment-for-Associate-AI-Engineer/actions/workflows/tests.yml/badge.svg)](https://github.com/Nanangsr/Assessment-for-Associate-AI-Engineer/actions/workflows/tests.yml)
+
 Ini adalah versi refactored dari layanan RAG (Retrieval-Augmented Generation) sederhana. Proyek ini bertujuan mengubah skrip proof-of-concept menjadi aplikasi yang memenuhi standar production-grade, dengan fokus pada prinsip Clean Architecture, keamanan, dan skalabilitas.
 
 # 🚀 Fitur Utama
@@ -24,7 +26,7 @@ Dibandingkan dengan versi legacy, versi ini memiliki peningkatan signifikan:
 │   ├── config.py       # Konfigurasi terpusat (Pydantic)
 │   ├── main.py         # Entry point aplikasi & Router
 │   └── models.py       # Skema data (Pydantic Models)
-├── tests/              # Unit & Integration tests
+├── test/               # Unit tests
 │   └── test_core.py
 ├── notes.md            # Laporan teknis refactoring
 ├── requirements.txt    # Daftar dependensi
@@ -35,7 +37,7 @@ Dibandingkan dengan versi legacy, versi ini memiliki peningkatan signifikan:
 
 Prasyarat
 
-Pastikan Python 3.10+ sudah terinstal.
+Pastikan Python 3.10+ sudah terinstal. Versi dependensi di `requirements.txt` sudah diuji dengan Python 3.13.
 
 1. Instalasi Dependensi
 
@@ -73,6 +75,8 @@ Jalankan perintah:
 ```
 pytest -v
 ```
+
+Hasil terakhir: 5 tes lulus. Tes juga dijalankan otomatis oleh GitHub Actions di setiap push dan pull request.
 
 ⚙️ Konfigurasi (Opsional)
 
